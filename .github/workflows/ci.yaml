@@ -59,7 +59,7 @@ jobs:
           name: unit_test_log${{ matrix.python-version }}
           path: unit_test_log${{ matrix.python-version }}.log
       - name: Upload coverage reports to Codecov with GitHub Action
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         # Don't run coverage on merge queue CI to avoid duplicating reports
         # to codecov. See https://github.com/matplotlib/napari-matplotlib/issues/155
         if: github.event_name != 'merge_group'
